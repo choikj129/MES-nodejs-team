@@ -23,3 +23,28 @@
 
 ## 구현 영상
 https://youtu.be/HiMQ-7QOXbo
+
+## 실행 방법
+
+**필요한 것:** Node.js, MySQL, Python(pandas, pymysql, matplotlib, numpy)
+
+1. MySQL에 DB를 만들고 `db/` 폴더의 SQL 파일을 모두 실행합니다.
+2. 프로젝트 폴더에 `db.json`을 만들어 접속 정보를 적습니다.
+
+   ```json
+   {
+     "host": "localhost",
+     "port": 3306,
+     "user": "사용자",
+     "password": "비밀번호",
+     "database": "DB 이름"
+   }
+   ```
+
+3. 서버를 켜고 `http://localhost:3000`을 엽니다. `python-shell`은 `package.json`에 빠져 있어 따로 설치합니다.
+
+   ```bash
+   npm install
+   npm install python-shell
+   npm start
+   ```
